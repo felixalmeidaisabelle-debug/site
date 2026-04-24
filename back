@@ -1,0 +1,6 @@
+if (op.proximo === "reiniciar") {
+  document.getElementById("tela-jogo").style.display = "none";
+  document.getElementById("tela-capa").style.display = "flex"; // volta à capa
+  historico = [];
+  return;
+}
