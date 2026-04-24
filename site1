@@ -1,0 +1,7 @@
+// Ao clicar em "Iniciar aventura"
+document.getElementById("btn-iniciar").addEventListener("click", () => {
+  historico = ["passo1"];
+  document.getElementById("tela-capa").style.display = "none";  // esconde a capa
+  document.getElementById("tela-jogo").style.display = "block"; // mostra o jogo
+  renderPasso("passo1");
+});
